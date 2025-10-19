@@ -5,38 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AJAX con APIs - Semana 13</title>
 <style>
-  body { font-family: Calibri, Arial, sans-serif; margin: 24px; background:#f7f7f7; }
-  .toolbar { display:flex; gap:8px; margin-bottom: 12px; align-items:center; flex-wrap:wrap; }
-  .card { border:1px solid #ccc; border-radius:8px; padding:12px; margin:8px 0; background:#fff; display:flex; gap:12px; align-items:center; }
-  .muted { color:#666; font-size: 0.9rem; }
-  .loader { display:none; }
-  #lista { margin-top:12px; }
-  img.sprite { width:64px; height:64px; object-fit:contain; }
-  .badge { background:#eee; padding:4px 8px; border-radius:999px; font-size:0.85rem; }
-  .error { color:#a00; }
+body { font-family: Calibri, Arial, sans-serif; margin: 24px; }
+.toolbar { display:flex; gap:8px; margin-bottom: 12px; }
+.card { border:1px solid #ccc; border-radius:8px; padding:12px; margin:8px 0; }
+.muted { color:#666; font-size: 0.9rem; }
+.loader { display:none; }
 </style>
 </head>
 <body>
-  <h1>Consumo de API pública con fetch() — Semana 13</h1>
-  <div class="toolbar">
-    <div class="controls">
-      <label for="selApi">API:</label>
-      <select id="selApi">
-        <option value="poke">PokéAPI (pokémon)</option>
-        <option value="cat">Cat Facts (frases)</option>
-      </select>
-    </div>
-    <div class="controls">
-      <input id="txtFiltro" type="text" placeholder="Filtrar por nombre / texto..." />
-      <button id="btnCargar">Cargar datos</button>
-      <button id="btnReload" title="Recargar últimos datos">↻</button>
-      <span id="count" class="badge">0</span>
-    </div>
-  </div>
-
-  <div id="estado" class="muted">Esperando acción.</div>
-  <div id="loader" class="loader muted">Cargando…</div>
-  <div id="lista"></div>
-  <script src="app.js"></script>
+<h1>Consumo de API pública con fetch()</h1>
+<div class="toolbar">
+  <input id="txtFiltro" type="text" placeholder="Filtrar por nombre..." />
+  <button id="btnCargar">Cargar datos</button>
+</div>
+<div id="estado" class="muted"></div>
+<div id="loader" class="loader">Cargando...</div>
+<div id="lista"></div>
+<script src="app.js"></script>
 </body>
 </html>
